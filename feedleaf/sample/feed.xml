@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel><title>Tidewater Almanac</title><link>https://lumenatom.github.io/feedleaf/sample/</link><description>Invented sample articles for trying Feedleaf</description>
+<item><title>The harbor that learned to listen to the tide</title><link>https://lumenatom.github.io/feedleaf/sample/harbor.html</link><guid>https://lumenatom.github.io/feedleaf/sample/harbor.html</guid><dc:creator>Mara Ellwood</dc:creator><pubDate>Mon, 28 Dec 2026 07:00:00 GMT</pubDate><description><![CDATA[<p>For most of its life the harbor at Ostermouth fought the sea. Its walls were high, its gates were heavy, and every winter the water found a way in all the same.</p>]]></description><content:encoded><![CDATA[<img src="https://lumenatom.github.io/feedleaf/sample/harbor.jpg" alt="Drawing of sailing boats at sunset">
+<p>For most of its life the harbor at Ostermouth fought the sea. Its walls were high, its gates were heavy, and every winter the water found a way in all the same.</p>
+<p>Three years ago the town tried something else. It opened the oldest gate, let the tide into the empty salt meadow behind the docks, and waited to see what would happen.</p>
+<h2>A meadow instead of a wall</h2>
+<p>What happened was <strong>quiet</strong>. The meadow took the first storm like a sponge. The streets stayed dry, and in the morning there were herons where the car park used to be.</p>
+<blockquote><p>We spent a century telling the water where to go. It turns out we could have asked.</p></blockquote>
+<p>The harbor master, Edda Quill, now keeps a notebook instead of a siren. Each evening she writes down three things:</p>
+<ul><li>how high the water came</li><li>how long it stayed</li><li>who came with it: seals, geese, once a very lost otter</li></ul>
+<p>Other towns have started to call. She tells them all the same thing. Start small, leave the gate open, and <a href="margins.html">write everything down</a>.</p>]]></content:encoded></item>
+<item><title>Cómo duerme un bosque en invierno</title><link>https://lumenatom.github.io/feedleaf/sample/bosque.html</link><guid>https://lumenatom.github.io/feedleaf/sample/bosque.html</guid><dc:creator>Inés Robledal</dc:creator><pubDate>Sun, 27 Dec 2026 07:00:00 GMT</pubDate><description><![CDATA[<p>A primera vista, un bosque en enero parece vacío. No hay hojas, no hay cantos y el suelo está duro como una mesa.</p>]]></description><content:encoded><![CDATA[<img src="https://lumenatom.github.io/feedleaf/sample/forest.jpg" alt="Dibujo de un bosque de abetos">
+<p>A primera vista, un bosque en enero parece vacío. No hay hojas, no hay cantos y el suelo está duro como una mesa.</p>
+<p>Pero basta con quedarse quieto diez minutos. Bajo la corteza, la savia baja despacio hacia las raíces, donde el frío no llega.</p>
+<h2>El reloj de las raíces</h2>
+<p>Los robles cuentan los días cortos, no el frío. Por eso una semana cálida en febrero no los engaña: todavía falta luz, y ellos lo saben.</p>
+<blockquote><p>Un árbol dormido no está quieto. Está esperando con mucha atención.</p></blockquote>
+<p>La guardabosques Lucía Arce mide ese sueño con un aparato sencillo, un vaso y un hilo. Cuando el hilo se tensa, dice, falta poco para la primavera.</p>]]></content:encoded></item>
+<item><title>In praise of wide margins</title><link>https://lumenatom.github.io/feedleaf/sample/margins.html</link><guid>https://lumenatom.github.io/feedleaf/sample/margins.html</guid><dc:creator>Odile Farrow</dc:creator><pubDate>Sat, 26 Dec 2026 07:00:00 GMT</pubDate><description><![CDATA[<p>A page is mostly the space around the words. Take that space away and the same sentence starts to shout.</p>]]></description><content:encoded><![CDATA[<p>A page is mostly the space around the words. Take that space away and the same sentence starts to shout.</p>
+<p>Old printers knew this well. They left room for a thumb, for a pencil, and for the reader's next thought.</p>
+<h2>Room to think</h2>
+<p>A wide margin says that nobody is in a hurry. It lets the eye come back to the start of the next line without getting lost, and it gives a long paragraph a place to breathe.</p>
+<p>Try it with any text you find tiring. Make the lines a little shorter, and read it again.</p>]]></content:encoded></item>
+</channel></rss>
